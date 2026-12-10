@@ -671,62 +671,12 @@ button {
 }
 
 /* ==========================================================================
-   Site Footer (Clean LinkedIn Contact — No Placeholder Emails)
+   Site Footer (Minimal Editorial Colophon)
    ========================================================================== */
 .site-footer {
   border-top: 1px solid var(--border-hairline);
   background-color: var(--bg-alabaster);
-  padding-block: clamp(3.5rem, 6vw, 5.25rem) 2.5rem;
-}
-
-.footer-top {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem 2rem;
-  padding-bottom: 2.25rem;
-  border-bottom: 1px solid var(--border-hairline);
-}
-
-.footer-heading {
-  font-family: var(--font-serif);
-  font-size: clamp(1.85rem, 3.4vw, 2.75rem);
-  font-weight: 400;
-  letter-spacing: -0.025em;
-  line-height: 1.15;
-  margin: 0.85rem 0 0;
-  max-width: 18ch;
-}
-
-.linkedin-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.7rem;
-  padding: 0.95rem 1.55rem;
-  background-color: var(--ink-primary);
-  color: var(--bg-alabaster);
-  border: 1px solid var(--ink-primary);
-  border-radius: var(--radius-sm);
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s var(--ease-atelier);
-}
-
-.linkedin-btn:hover {
-  background-color: var(--accent-ochre-bright);
-  color: var(--ink-primary);
-  border-color: var(--accent-ochre);
-  transform: translateY(-2px);
-}
-
-.linkedin-btn svg {
-  width: 16px;
-  height: 16px;
-  flex-shrink: 0;
+  padding-block: 2rem;
 }
 
 .footer-bottom {
@@ -735,7 +685,6 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding-top: 1.65rem;
   font-family: var(--font-mono);
   font-size: 0.75rem;
   color: var(--ink-faint);
