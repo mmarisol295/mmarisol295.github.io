@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NBC Sports RWC (2018) — Rugby World Cup Microsite · Marisol Mejia</title>
+  <meta name="description" content="Case study by Marisol Mejia, Lead Designer for the NBC Sports Rugby World Cup 2018 microsite: +14% bundle pass conversion lift from A/B testing and interactive desktop &amp; mobile Figma prototypes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-mark">
+        Marisol Mejia<span class="brand-dot" aria-hidden="true"></span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="../index.html#work" class="nav-link is-active">Work</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="https://www.linkedin.com/in/marisolmejia" target="_blank" rel="noopener noreferrer" class="nav-link nav-link--external">
+          LinkedIn <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <article>
+      <!-- Case Study Hero -->
+      <header class="case-hero">
+        <div class="container">
+          <a href="../index.html#work" class="breadcrumb">← Back to Selected Work</a>
+          <p class="eyebrow">Case Study 02 · NBC Sports</p>
+          <h1 class="case-title">NBC Sports RWC 2018</h1>
+          <p class="case-subtitle">
+            Designing the NBC Sports Rugby World Cup microsite to streamline match discovery, spotlight bundle passes, and grow Sports Gold subscriptions—backed by a +14% A/B conversion lift and live interactive prototypes.
+          </p>
+
+          <dl class="case-meta-grid">
+            <div class="case-meta-item">
+              <dt>Role</dt>
+              <dd>Lead Designer</dd>
+            </div>
+            <div class="case-meta-item">
+              <dt>Team</dt>
+              <dd>2 Engineers · Product Managers</dd>
+            </div>
+            <div class="case-meta-item">
+              <dt>Year</dt>
+              <dd>2018 (Live Jul–Oct 2018)</dd>
+            </div>
+            <div class="case-meta-item">
+              <dt>Key Result</dt>
+              <dd>+14% Bundle Pass Click Lift</dd>
+            </div>
+          </dl>
+        </div>
+      </header>
+
+      <!-- Hero Banner -->
+      <div class="container case-banner-wrap">
+        <figure class="case-banner">
+          <button type="button" class="zoom-trigger"
+            data-lightbox-src="../assets/images/nbc-sports/01-hero-banner.png"
+            data-lightbox-alt="NBC Sports Rugby World Cup 2018 microsite banner"
+            data-lightbox-caption="NBC Sports Rugby World Cup 2018 — Microsite Design Overview.">
+            <img src="../assets/images/nbc-sports/01-hero-banner.png" alt="NBC Sports Rugby World Cup 2018 microsite banner">
+            <span class="zoom-badge">Zoom ⤢</span>
+          </button>
+        </figure>
+      </div>
+
+      <!-- Section 1: Overview, Challenge, Constraints -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">01 · Overview &amp; Business Alignment</p>
+          <h2 class="case-h2">Challenge, Constraints &amp; Strategy</h2>
+
+          <div class="case-prose">
+            <p>
+              I served as the <strong>Lead Designer</strong> on the NBC Sports Rugby World Cup 2018 microsite, collaborating closely with 2 engineers and product managers from initial business alignment through launch.
+            </p>
+            <p>
+              Our challenge was to create a microsite on NBC Sports where fans could browse and purchase individual match cards, explore bundle passes, and view full tournament game schedules—while keeping context short and sweet to minimize cognitive load.
+            </p>
+          </div>
+
+          <div class="spec-columns">
+            <div class="spec-card">
+              <h3 class="spec-card-title">Core Objectives</h3>
+              <ol>
+                <li>Highlight high-value bundle passes</li>
+                <li>Endorse the Sports Gold Pass</li>
+                <li>Keep context short and sweet to minimize cognitive load</li>
+              </ol>
+            </div>
+
+            <div class="spec-card">
+              <h3 class="spec-card-title">Constraints</h3>
+              <ol>
+                <li>Limited space available for each match card</li>
+                <li>Broadcast &amp; content regulations</li>
+                <li>Tight pre-tournament launch timeframe</li>
+              </ol>
+            </div>
+
+            <div class="spec-card">
+              <h3 class="spec-card-title">Assumptions</h3>
+              <ol>
+                <li>Our site offers better price deals compared to competitors</li>
+                <li>Bundle passes drive the majority of revenue</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="editorial-callout">
+            <p>
+              <strong>NDA Note:</strong> Due to non-disclosure agreements, certain proprietary data and official final production assets cannot be shared publicly. The designs and interactive prototypes shown closely reflect the final shipped experience.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Discovery, User Stories & Task Flow -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">02 · Discovery &amp; Architecture</p>
+          <h2 class="case-h2">Step 1–2: Business Strategy, User Stories &amp; Task Flow</h2>
+
+          <div class="case-prose">
+            <p>
+              <strong>Step 1:</strong> Met with business stakeholders to align on conversion strategy, revenue goals, subscription expectations, and regulatory requirements.
+            </p>
+            <p>
+              <strong>Step 2:</strong> Defined the audience through personas and user stories, researched past World Cups and international tournaments, and built a UX competitive analysis. Below are examples of the user stories and the core purchase task flow for selecting a match card.
+            </p>
+          </div>
+
+          <figure class="artifact-figure">
+            <button type="button" class="zoom-trigger"
+              data-lightbox-src="../assets/images/nbc-sports/02-user-stories.png"
+              data-lightbox-alt="NBC Sports Rugby World Cup user stories articulating fan goals, motivations, and drivers"
+              data-lightbox-caption="User Stories — articulating user context, goals, motivations, and purchasing drivers.">
+              <img src="../assets/images/nbc-sports/02-user-stories.png" alt="NBC Sports Rugby World Cup user stories articulating fan goals, motivations, and drivers" loading="lazy">
+              <span class="zoom-badge">Zoom ⤢</span>
+            </button>
+            <figcaption class="artifact-caption">
+              <span class="artifact-caption-num">FIG 01</span>
+              <span>User Stories — empathizing with fan context, motivations, and purchasing drivers.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="artifact-figure">
+            <button type="button" class="zoom-trigger"
+              data-lightbox-src="../assets/images/nbc-sports/03-task-flow.png"
+              data-lightbox-alt="Task flow diagram depicting a user purchasing a match card on NBC Sports"
+              data-lightbox-caption="Task Flow — mapping the end-to-end journey of a fan purchasing a match card.">
+              <img src="../assets/images/nbc-sports/03-task-flow.png" alt="Task flow diagram depicting a user purchasing a match card on NBC Sports" loading="lazy">
+              <span class="zoom-badge">Zoom ⤢</span>
+            </button>
+            <figcaption class="artifact-caption">
+              <span class="artifact-caption-num">FIG 02</span>
+              <span>Task Flow — end-to-end user journey for discovering and purchasing a match card.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Section 3: Wireframes -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">03 · Ideation &amp; Structure</p>
+          <h2 class="case-h2">Step 3: Desktop &amp; Mobile Wireframes</h2>
+
+          <div class="case-prose">
+            <p>
+              I collaborated directly with product managers to sketch concepts and wireframes, then reviewed structure and technical feasibility early with engineering across desktop and mobile viewports.
+            </p>
+          </div>
+
+          <div class="artifact-grid">
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/nbc-sports/04-desktop-wireframe.jpg"
+                data-lightbox-alt="NBC Sports Rugby World Cup desktop wireframe"
+                data-lightbox-caption="Desktop wireframe — bundle hierarchy, pool filtering, and match card grid.">
+                <img src="../assets/images/nbc-sports/04-desktop-wireframe.jpg" alt="NBC Sports Rugby World Cup desktop wireframe" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">FIG 03</span>
+                <span>Desktop wireframe</span>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/nbc-sports/05-mobile-wireframe.jpg"
+                data-lightbox-alt="NBC Sports Rugby World Cup mobile wireframe"
+                data-lightbox-caption="Mobile wireframe — compact match card scanning and bundle pass discovery.">
+                <img src="../assets/images/nbc-sports/05-mobile-wireframe.jpg" alt="NBC Sports Rugby World Cup mobile wireframe" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">FIG 04</span>
+                <span>Mobile wireframe</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: A/B Test (+14% Lift) -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">04 · Experimentation &amp; Validation</p>
+          <h2 class="case-h2">Step 4: A/B Testing Bundle Pass Messaging (+14% Lift)</h2>
+
+          <div class="case-prose">
+            <p>
+              Prior to launch we created a staging link and ran an A/B test with a pool of participants to decide which bundle pass card design to ship permanently. We wanted to measure the impact of removing the upfront price from the bundle passes—shifting visual focus to the value included—versus showing the $116 price directly on the card.
+            </p>
+            <p>
+              <strong>Hypothesis:</strong> If we remove the pricing from the bundle passes, then the number of “Buy Now” clicks will increase.
+            </p>
+          </div>
+
+          <div class="metric-band">
+            <div class="metric-card">
+              <p class="metric-label">Control · Option A</p>
+              <p class="metric-value">23%</p>
+              <p class="metric-detail">Buy Now click rate when upfront price ($116) was shown on bundle pass cards.</p>
+            </div>
+            <div class="metric-card">
+              <p class="metric-label">Variant · Option B (Winner)</p>
+              <p class="metric-value">37%</p>
+              <p class="metric-detail">Buy Now click rate when price was removed in favor of clear value highlights.</p>
+            </div>
+            <div class="metric-card">
+              <p class="metric-label">Measured Impact</p>
+              <p class="metric-value">+14%</p>
+              <p class="metric-detail">Increase in bundle pass purchases—confirming users prioritized value over upfront cost.</p>
+            </div>
+          </div>
+
+          <div class="artifact-grid">
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/nbc-sports/06-ab-test-version-a.jpg"
+                data-lightbox-alt="Hand-drawn A/B test diagram comparing Option A at 23% versus winning Option B at 37%"
+                data-lightbox-caption="A/B Test diagram — Option A (price displayed: 23%) vs. Option B (value-led card: 37%, winner).">
+                <img src="../assets/images/nbc-sports/06-ab-test-version-a.jpg" alt="Hand-drawn A/B test diagram comparing Option A at 23% versus winning Option B at 37%" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">FIG 05</span>
+                <span>A/B test breakdown: Option A (23%) vs. winning value-led Option B (37%).</span>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/nbc-sports/07-ab-test-version-b.jpg"
+                data-lightbox-alt="A/B test hypothesis and +14% conversion findings write-up"
+                data-lightbox-caption="Hypothesis and experiment results — removing upfront pricing increased bundle pass purchases by 14% (23% control vs. 37% variant).">
+                <img src="../assets/images/nbc-sports/07-ab-test-version-b.jpg" alt="A/B test hypothesis and +14% conversion findings write-up" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">FIG 06</span>
+                <span>Original A/B test hypothesis and +14% bundle pass purchase findings.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Live Interactive Figma Prototypes -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">05 · Interactive Prototypes</p>
+          <h2 class="case-h2">Live Desktop &amp; Mobile Figma Prototypes</h2>
+
+          <div class="case-prose">
+            <p>
+              I worked closely with the developers to gauge technical feasibility and interactive behavior. Explore both live Figma prototypes below directly in the browser.
+            </p>
+          </div>
+
+          <div class="embed-stack">
+            <div class="embed-card">
+              <div class="embed-header">
+                <h3 class="embed-title">Desktop Prototype · NBC Sports RWC</h3>
+                <a href="https://www.figma.com/proto/kATo97ec5ICmRh69O3Y5OQ/NBC_Sports?node-id=0%3A2&amp;scaling=scale-down-width" target="_blank" rel="noopener noreferrer" class="embed-external">Open in Figma ↗</a>
+              </div>
+              <div class="embed-frame">
+                <iframe
+                  src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2FkATo97ec5ICmRh69O3Y5OQ%2FNBC_Sports%3Fnode-id%3D0%253A2%26scaling%3Dscale-down-width&amp;chrome=DOCUMENTATION"
+                  title="NBC Sports Rugby World Cup Desktop Figma Prototype"
+                  allowfullscreen
+                  loading="lazy"></iframe>
+              </div>
+              <p class="embed-caption">Desktop Prototype: Select bundle pass, view pool options, and scroll through match cards.</p>
+            </div>
+
+            <div class="embed-card">
+              <div class="embed-header">
+                <h3 class="embed-title">Mobile Prototype · NBC Sports RWC</h3>
+                <a href="https://www.figma.com/proto/YfyW6McLpn7Nb6rhGBHhYy/NBC_Sports_Mobile?node-id=15%3A2&amp;scaling=min-zoom" target="_blank" rel="noopener noreferrer" class="embed-external">Open in Figma ↗</a>
+              </div>
+              <div class="embed-frame embed-frame--mobile">
+                <iframe
+                  src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2FYfyW6McLpn7Nb6rhGBHhYy%2FNBC_Sports_Mobile%3Fnode-id%3D15%253A2%26scaling%3Dmin-zoom"
+                  title="NBC Sports Rugby World Cup Mobile Figma Prototype"
+                  allowfullscreen
+                  loading="lazy"></iframe>
+              </div>
+              <p class="embed-caption">Mobile Prototype: View pool options and scroll through match cards.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Launch Outcome -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">06 · Outcome</p>
+          <h2 class="case-h2">Launch Impact</h2>
+
+          <div class="case-prose">
+            <p>
+              The microsite launched in <strong>July 2018</strong> and ran through <strong>October 2018</strong>. The team was pleased with overall match and bundle purchase performance, and we saw a notable increase in users signing up for the <strong>NBC Sports Gold</strong> subscription over the course of the tournament.
+            </p>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <!-- Case Pagination -->
+    <nav class="case-pagination" aria-label="Case study pagination">
+      <div class="container case-pagination-inner">
+        <a href="amplify-boost-lectura.html" class="case-pager-link">
+          <span class="case-pager-dir">← Previous Project</span>
+          <span class="case-pager-title">Syllable Segmentation Game (2023)</span>
+        </a>
+        <a href="pratt-vr.html" class="case-pager-link case-pager-link--next">
+          <span class="case-pager-dir">Next Project →</span>
+          <span class="case-pager-title">Pratt VR Project (2019)</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="eyebrow">Connect</p>
+          <h2 class="footer-heading">Let’s talk product strategy, UX leadership, or your next build.</h2>
+        </div>
+        <a href="https://www.linkedin.com/in/marisolmejia" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+          Connect on LinkedIn ↗
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© Marisol Mejia · Senior Product Designer</span>
+        <div class="footer-links">
+          <a href="../index.html#work">Selected Work</a>
+          <a href="../index.html#about">About</a>
+          <a href="https://www.linkedin.com/in/marisolmejia" target="_blank" rel="noopener noreferrer">linkedin.com/in/marisolmejia</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

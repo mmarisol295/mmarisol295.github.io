@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 860" width="1280" height="860" role="img" aria-labelledby="b4-title b4-desc">
+  <title id="b4-title">Pratt VR Low-Fidelity Wireframe Board 04: Object Inspection and Corner-Drag Resize, Voice Help Overlay, and Post-Session Community Lounge</title>
+  <desc id="b4-desc">Monochrome low-fidelity architectural UX wireframe storyboard presenting three critical flows: Panel A Object inspection with corner-drag resize handles and bottom Menu dock; Panel B Global Voice Help modal overlay; Panel C Post-session Community Lounge and deferred trip suggestions; plus numbered interaction specs, input modalities, and AI voice transcripts.</desc>
+
+  <defs>
+    <style>
+      .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      .pin-num { font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; dominant-baseline: central; }
+      .label-xs { font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 0.06em; fill: #57524A; }
+      .spec-title { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 700; fill: #1A1916; }
+      .spec-body { font-family: 'Inter', sans-serif; font-size: 11px; fill: #4A463F; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="860" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="1279" height="859" fill="none" stroke="#1A1916" stroke-width="1"/>
+
+  <!-- Top Title Block -->
+  <rect x="0" y="0" width="1280" height="62" fill="#F7F7F5"/>
+  <line x1="0" y1="62" x2="1280" y2="62" stroke="#1A1916" stroke-width="1.2"/>
+  <text x="28" y="25" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.1em" fill="#57524A">PRATT VR — LOW-FIDELITY UX SPECIFICATION · BOARD 04 / 04</text>
+  <text x="28" y="47" class="sans" font-size="17" font-weight="700" fill="#1A1916">Object Inspection / Corner-Drag Resize · Voice “Help” Overlay · Post-Session Community Lounge</text>
+  <text x="1252" y="26" class="mono" font-size="10" fill="#57524A" text-anchor="end">END-TO-END SYSTEM STATES</text>
+  <text x="1252" y="45" class="mono" font-size="10" fill="#57524A" text-anchor="end">INPUTS: AIRTAP DRAG · VOICE · GAZE</text>
+
+  <!-- THREE HORIZONTAL WIREFRAME PANELS (A, B, C) -->
+  <!-- ====================================================================== -->
+  <!-- PANEL A: OBJECT INSPECTION & CORNER-DRAG RESIZE (x: 28..424)           -->
+  <!-- ====================================================================== -->
+  <g transform="translate(28, 82)">
+    <!-- Mini VR Headset Icon -->
+    <g transform="translate(174, 0)" fill="none" stroke="#1A1916" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6" y="4" width="38" height="22" rx="5"/>
+      <path d="M2 10 h4 v10 h-4 z M44 10 h4 v10 h-4 z"/>
+      <path d="M18 26 c2 -4 12 -4 14 0"/>
+    </g>
+    <text x="198" y="42" class="mono" font-size="10" font-weight="700" fill="#1A1916" text-anchor="middle">4A · OBJECT INSPECTION &amp; CORNER-DRAG RESIZE</text>
+
+    <!-- Viewport A -->
+    <rect x="0" y="54" width="396" height="316" rx="18" fill="#FFFFFF" stroke="#1A1916" stroke-width="2.2"/>
+    <rect x="10" y="64" width="376" height="296" rx="11" fill="#F7F7F5" stroke="#D2CFC7" stroke-width="1"/>
+
+    <!-- Top Label -->
+    <text x="24" y="84" class="mono" font-size="9.5" font-weight="600" fill="#57524A">ARTWORK VIEW · SCALE: 125%</text>
+    <text x="372" y="84" class="mono" font-size="9" fill="#57524A" text-anchor="end">DOUBLE AIRTAP = BACK</text>
+
+    <!-- Resizable Artwork Wireframe Box with 4 Corner Drag Handles -->
+    <rect x="58" y="106" width="280" height="170" rx="4" fill="#FFFFFF" stroke="#1A1916" stroke-width="2"/>
+    <!-- Dashed original size ghost outline -->
+    <rect x="86" y="122" width="224" height="138" fill="none" stroke="#A6A198" stroke-width="1" stroke-dasharray="4 3"/>
+
+    <!-- Wireframe Image Placeholder -->
+    <rect x="164" y="150" width="68" height="48" rx="4" fill="#F7F7F5" stroke="#1A1916" stroke-width="1.4"/>
+    <circle cx="182" cy="166" r="4" fill="none" stroke="#1A1916" stroke-width="1.2"/>
+    <polyline points="170,190 189,173 202,184 214,175 226,190" fill="none" stroke="#1A1916" stroke-width="1.2"/>
+    <text x="198" y="218" class="sans" font-size="12" font-weight="700" fill="#1A1916" text-anchor="middle">“The School of Athens”</text>
+    <text x="198" y="235" class="mono" font-size="9" fill="#57524A" text-anchor="middle">AUDIO STORY PLAYING · 00:48 / 02:15</text>
+
+    <!-- 4 Solid Corner-Drag Resize Handles -->
+    <rect x="50" y="98" width="16" height="16" rx="2" fill="#1A1916"/>
+    <rect x="330" y="98" width="16" height="16" rx="2" fill="#1A1916"/>
+    <rect x="50" y="268" width="16" height="16" rx="2" fill="#1A1916"/>
+    <rect x="330" y="268" width="16" height="16" rx="2" fill="#1A1916"/>
+    <!-- Diagonal Resize Arrow at Bottom-Right Handle (Clear Open Space) -->
+    <line x1="348" y1="286" x2="365" y2="300" stroke="#1A1916" stroke-width="1.6"/>
+    <polyline points="357,300 365,300 365,292" fill="none" stroke="#1A1916" stroke-width="1.6"/>
+    <text x="322" y="264" class="mono" font-size="8" font-weight="600" fill="#1A1916" text-anchor="end">HOLD + DRAG</text>
+
+    <!-- Bottom Gaze Menu Dock (Generous Padding) -->
+    <rect x="116" y="302" width="164" height="44" rx="6" fill="#EDEDEA" stroke="#1A1916" stroke-width="1.6"/>
+    <text x="198" y="321" class="mono" font-size="10.5" font-weight="700" fill="#1A1916" text-anchor="middle">MENU</text>
+    <text x="198" y="336" class="mono" font-size="7.8" fill="#57524A" text-anchor="middle">GAZE BOTTOM / SAY "MENU"</text>
+
+    <!-- Pins 1 & 2 -->
+    <g transform="translate(58, 98)"><circle r="11" fill="#1A1916"/><text class="pin-num">1</text></g>
+    <g transform="translate(280, 324)"><circle r="11" fill="#1A1916"/><text class="pin-num">2</text></g>
+
+    <!-- Mini AI Transcript A -->
+    <rect x="0" y="384" width="396" height="106" rx="8" fill="#F7F7F5" stroke="#1A1916" stroke-width="1.2"/>
+    <text x="14" y="404" class="mono" font-size="9.5" font-weight="700" fill="#1A1916">AI VOICE — INSPECTION</text>
+    <text x="14" y="423" class="sans" font-size="11.2" fill="#1A1916">“To bring the painting closer or adjust its size,</text>
+    <text x="14" y="440" class="sans" font-size="11.2" fill="#1A1916">airtap, hold, and drag any corner—or say ‘zoom in’.</text>
+    <text x="14" y="457" class="sans" font-size="11.2" fill="#1A1916">To open your menu, look below the painting and</text>
+    <text x="14" y="474" class="sans" font-size="11.2" fill="#1A1916">airtap Menu, or simply say ‘menu’.”</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- PANEL B: GLOBAL VOICE "HELP" OVERLAY (x: 442..838)                     -->
+  <!-- ====================================================================== -->
+  <g transform="translate(442, 82)">
+    <g transform="translate(174, 0)" fill="none" stroke="#1A1916" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6" y="4" width="38" height="22" rx="5"/>
+      <path d="M2 10 h4 v10 h-4 z M44 10 h4 v10 h-4 z"/>
+      <path d="M18 26 c2 -4 12 -4 14 0"/>
+    </g>
+    <text x="198" y="42" class="mono" font-size="10" font-weight="700" fill="#1A1916" text-anchor="middle">4B · GLOBAL VOICE “HELP” OVERLAY</text>
+
+    <!-- Viewport B -->
+    <rect x="0" y="54" width="396" height="316" rx="18" fill="#FFFFFF" stroke="#1A1916" stroke-width="2.2"/>
+    <!-- Dimmed Background Scene Wireframe -->
+    <rect x="10" y="64" width="376" height="296" rx="11" fill="#E5E3DD" stroke="#D2CFC7" stroke-width="1"/>
+    <text x="24" y="84" class="mono" font-size="8.5" fill="#7A746A">BACKGROUND PAUSED · TRIGGERED BY VOICE: "HELP"</text>
+
+    <!-- Centered Floating Help Modal Overlay -->
+    <rect x="34" y="96" width="328" height="248" rx="10" fill="#FFFFFF" stroke="#1A1916" stroke-width="2.2"/>
+
+    <!-- Voice Listening Header -->
+    <rect x="50" y="110" width="296" height="34" rx="5" fill="#F7F7F5" stroke="#1A1916" stroke-width="1.2"/>
+    <!-- Mic mini icon -->
+    <g transform="translate(62, 117)" fill="none" stroke="#1A1916" stroke-width="1.5">
+      <rect x="4" y="1" width="6" height="10" rx="3"/>
+      <path d="M1 8 a6 6 0 0 0 12 0"/>
+      <line x1="7" y1="14" x2="7" y2="17"/>
+    </g>
+    <text x="86" y="131" class="mono" font-size="10.5" font-weight="700" fill="#1A1916">AI ASSISTANT · LISTENING...</text>
+
+    <!-- 4 Oversized High-Contrast Help Options -->
+    <rect x="50" y="154" width="296" height="36" rx="5" fill="#1A1916"/>
+    <text x="64" y="176" class="sans" font-size="12" font-weight="600" fill="#FFFFFF">1. Replay Last Audio Instruction</text>
+
+    <rect x="50" y="198" width="296" height="36" rx="5" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.4"/>
+    <text x="64" y="220" class="sans" font-size="12" font-weight="600" fill="#1A1916">2. Recenter View &amp; Check Safe Space</text>
+
+    <rect x="50" y="242" width="296" height="36" rx="5" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.4"/>
+    <text x="64" y="264" class="sans" font-size="12" font-weight="600" fill="#1A1916">3. Return to Home Screen</text>
+
+    <rect x="50" y="286" width="296" height="36" rx="5" fill="#EDEDEA" stroke="#1A1916" stroke-width="1.4" stroke-dasharray="4 2"/>
+    <text x="64" y="308" class="sans" font-size="12" font-weight="600" fill="#1A1916">4. Notify Activity Staff / Pause Headset</text>
+
+    <!-- Pins 3 & 4 -->
+    <g transform="translate(34, 110)"><circle r="11" fill="#1A1916"/><text class="pin-num">3</text></g>
+    <g transform="translate(346, 304)"><circle r="11" fill="#1A1916"/><text class="pin-num">4</text></g>
+
+    <!-- Mini AI Transcript B -->
+    <rect x="0" y="384" width="396" height="106" rx="8" fill="#F7F7F5" stroke="#1A1916" stroke-width="1.2"/>
+    <text x="14" y="404" class="mono" font-size="9.5" font-weight="700" fill="#1A1916">AI VOICE — HELP OVERLAY</text>
+    <text x="14" y="423" class="sans" font-size="11.2" fill="#1A1916">“I’m right here, Margie—your tour is safely paused.</text>
+    <text x="14" y="440" class="sans" font-size="11.2" fill="#1A1916">Say a number or tap any option: 1 to replay audio,</text>
+    <text x="14" y="457" class="sans" font-size="11.2" fill="#1A1916">2 to recenter your view, 3 to go home, or 4 if you’d</text>
+    <text x="14" y="474" class="sans" font-size="11.2" fill="#1A1916">like me to alert a staff member nearby.”</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- PANEL C: POST-SESSION COMMUNITY LOUNGE & SUGGESTIONS (x: 856..1252)    -->
+  <!-- ====================================================================== -->
+  <g transform="translate(856, 82)">
+    <g transform="translate(174, 0)" fill="none" stroke="#1A1916" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6" y="4" width="38" height="22" rx="5"/>
+      <path d="M2 10 h4 v10 h-4 z M44 10 h4 v10 h-4 z"/>
+      <path d="M18 26 c2 -4 12 -4 14 0"/>
+    </g>
+    <text x="198" y="42" class="mono" font-size="10" font-weight="700" fill="#1A1916" text-anchor="middle">4C · POST-SESSION COMMUNITY LOUNGE &amp; SUGGESTIONS</text>
+
+    <!-- Viewport C -->
+    <rect x="0" y="54" width="396" height="316" rx="18" fill="#FFFFFF" stroke="#1A1916" stroke-width="2.2"/>
+    <rect x="10" y="64" width="376" height="296" rx="11" fill="#F7F7F5" stroke="#D2CFC7" stroke-width="1"/>
+
+    <text x="24" y="86" class="mono" font-size="9.5" font-weight="700" fill="#1A1916">SESSION COMPLETE · THE VATICAN (15:00)</text>
+
+    <!-- Top Block: Community Lounge Social Connection Card -->
+    <rect x="24" y="98" width="348" height="108" rx="8" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.8"/>
+    <text x="38" y="118" class="mono" font-size="9" font-weight="700" fill="#57524A">SHARE WITH YOUR COMMUNITY LOUNGE</text>
+    <!-- 3 Resident Wireframe Avatars -->
+    <circle cx="52" cy="144" r="14" fill="#EDEDEA" stroke="#1A1916" stroke-width="1.3"/>
+    <text x="52" y="148" class="mono" font-size="9" font-weight="700" fill="#1A1916" text-anchor="middle">J</text>
+    <circle cx="84" cy="144" r="14" fill="#EDEDEA" stroke="#1A1916" stroke-width="1.3"/>
+    <text x="84" y="148" class="mono" font-size="9" font-weight="700" fill="#1A1916" text-anchor="middle">E</text>
+    <circle cx="116" cy="144" r="14" fill="#EDEDEA" stroke="#1A1916" stroke-width="1.3"/>
+    <text x="116" y="148" class="mono" font-size="9" font-weight="700" fill="#1A1916" text-anchor="middle">R</text>
+    <text x="142" y="141" class="sans" font-size="11.5" font-weight="700" fill="#1A1916">John + 2 residents in Lounge</text>
+    <text x="142" y="157" class="sans" font-size="10.5" fill="#57524A">Voice chat &amp; shared memory wall</text>
+    <rect x="38" y="170" width="320" height="26" rx="4" fill="#1A1916"/>
+    <text x="198" y="187" class="mono" font-size="9.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">JOIN COMMUNITY LOUNGE · OR SAY "JOIN"</text>
+
+    <!-- Bottom Block: Deferred Post-Session Suggestions -->
+    <text x="24" y="226" class="mono" font-size="9" font-weight="700" fill="#57524A">SUGGESTED NEXT TRIPS (POPULATED POST-SESSION)</text>
+
+    <rect x="24" y="236" width="168" height="106" rx="6" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.4"/>
+    <rect x="34" y="246" width="148" height="44" rx="3" fill="#EDEDEA" stroke="#8E8A82" stroke-width="1"/>
+    <line x1="34" y1="246" x2="182" y2="290" stroke="#C7C4BC" stroke-width="1"/>
+    <text x="36" y="308" class="sans" font-size="11" font-weight="700" fill="#1A1916">Uffizi Gallery, Italy</text>
+    <text x="36" y="324" class="mono" font-size="8.5" fill="#57524A">15 MIN · SAVE FOR NEXT</text>
+
+    <rect x="204" y="236" width="168" height="106" rx="6" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.4"/>
+    <rect x="214" y="246" width="148" height="44" rx="3" fill="#EDEDEA" stroke="#8E8A82" stroke-width="1"/>
+    <line x1="214" y1="246" x2="362" y2="290" stroke="#C7C4BC" stroke-width="1"/>
+    <text x="216" y="308" class="sans" font-size="11" font-weight="700" fill="#1A1916">Amalfi Coast Walk</text>
+    <text x="216" y="324" class="mono" font-size="8.5" fill="#57524A">15 MIN · SAVE FOR NEXT</text>
+
+    <!-- Pins 5 & 6 -->
+    <g transform="translate(24, 98)"><circle r="11" fill="#1A1916"/><text class="pin-num">5</text></g>
+    <g transform="translate(24, 236)"><circle r="11" fill="#1A1916"/><text class="pin-num">6</text></g>
+
+    <!-- Mini AI Transcript C -->
+    <rect x="0" y="384" width="396" height="106" rx="8" fill="#F7F7F5" stroke="#1A1916" stroke-width="1.2"/>
+    <text x="14" y="404" class="mono" font-size="9.5" font-weight="700" fill="#1A1916">AI VOICE — POST-SESSION LOUNGE</text>
+    <text x="14" y="423" class="sans" font-size="11.2" fill="#1A1916">“That concludes your Vatican visit, Margie. John</text>
+    <text x="14" y="440" class="sans" font-size="11.2" fill="#1A1916">and two neighbors are in the Community Lounge</text>
+    <text x="14" y="457" class="sans" font-size="11.2" fill="#1A1916">to share memories. I’ve also queued two new art</text>
+    <text x="14" y="474" class="sans" font-size="11.2" fill="#1A1916">trips below whenever you’d like to explore next.”</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- BOTTOM SPECIFICATION MATRIX (y: 598..838)                              -->
+  <!-- ====================================================================== -->
+  <line x1="0" y1="594" x2="1280" y2="594" stroke="#1A1916" stroke-width="1.2"/>
+  <rect x="0" y="595" width="1280" height="264" fill="#F7F7F5"/>
+
+  <text x="28" y="622" class="mono" font-size="11" font-weight="700" letter-spacing="0.1em" fill="#1A1916">NUMBERED INTERACTION SPECIFICATIONS (PANELS 4A – 4C)</text>
+  <text x="1252" y="622" class="mono" font-size="10" fill="#57524A" text-anchor="end">MODALITIES: VOICE · GAZE · AIRTAP · HOLD &amp; DRAG</text>
+  <line x1="28" y1="634" x2="1252" y2="634" stroke="#1A1916" stroke-width="1"/>
+
+  <!-- 3-Column Spec Grid (2 rows x 3 columns = 6 numbered specs) -->
+  <!-- Spec 1 -->
+  <g transform="translate(28, 654)">
+    <circle cx="11" cy="8" r="11" fill="#1A1916"/><text x="11" y="8" class="pin-num">1</text>
+    <text x="30" y="12" class="spec-title">Corner-Drag Resize Handles (Low Vision Aid)</text>
+    <text x="30" y="30" class="spec-body">High-contrast 16px corner anchors let seniors airtap,</text>
+    <text x="30" y="45" class="spec-body">hold, and drag to enlarge artwork details—or say</text>
+    <text x="30" y="60" class="spec-body">“Zoom in” / “Reset size” for zero-fatigue control.</text>
+  </g>
+
+  <!-- Spec 2 -->
+  <g transform="translate(28, 742)">
+    <circle cx="11" cy="8" r="11" fill="#1A1916"/><text x="11" y="8" class="pin-num">2</text>
+    <text x="30" y="12" class="spec-title">Gaze-Bottom Menu &amp; Double-Airtap Back</text>
+    <text x="30" y="30" class="spec-body">Menu remains hidden until user looks below frame</text>
+    <text x="30" y="45" class="spec-body">or says “Menu,” keeping art uncluttered; double</text>
+    <text x="30" y="60" class="spec-body">airtap immediately returns to the Vatican gallery.</text>
+  </g>
+
+  <!-- Spec 3 -->
+  <g transform="translate(442, 654)">
+    <circle cx="11" cy="8" r="11" fill="#1A1916"/><text x="11" y="8" class="pin-num">3</text>
+    <text x="30" y="12" class="spec-title">Zero-Friction Global “Help” Interrupt</text>
+    <text x="30" y="30" class="spec-body">Saying “Help” anywhere immediately pauses motion</text>
+    <text x="30" y="45" class="spec-body">and narration, dimming the scene to eliminate</text>
+    <text x="30" y="60" class="spec-body">disorientation and opening 4 numbered actions.</text>
+  </g>
+
+  <!-- Spec 4 -->
+  <g transform="translate(442, 742)">
+    <circle cx="11" cy="8" r="11" fill="#1A1916"/><text x="11" y="8" class="pin-num">4</text>
+    <text x="30" y="12" class="spec-title">Human Caregiver Escalation Fallback</text>
+    <text x="30" y="30" class="spec-body">Option 4 alerts retirement community activity staff</text>
+    <text x="30" y="45" class="spec-body">and pauses the headset—bridging virtual autonomy</text>
+    <text x="30" y="60" class="spec-body">with real-world care and physical reassurance.</text>
+  </g>
+
+  <!-- Spec 5 -->
+  <g transform="translate(856, 654)">
+    <circle cx="11" cy="8" r="11" fill="#1A1916"/><text x="11" y="8" class="pin-num">5</text>
+    <text x="30" y="12" class="spec-title">Shared Community Lounge (Combating Isolation)</text>
+    <text x="30" y="30" class="spec-body">Connects Margie with John and fellow residents</text>
+    <text x="30" y="45" class="spec-body">right after an emotional memory experience to spark</text>
+    <text x="30" y="60" class="spec-body">real conversation and shared social engagement.</text>
+  </g>
+
+  <!-- Spec 6 -->
+  <g transform="translate(856, 742)">
+    <circle cx="11" cy="8" r="11" fill="#1A1916"/><text x="11" y="8" class="pin-num">6</text>
+    <text x="30" y="12" class="spec-title">Post-Session Personalized Suggestions</text>
+    <text x="30" y="30" class="spec-body">Relocated from Home (Board 02) to session end so</text>
+    <text x="30" y="45" class="spec-body">seniors discover related 15-minute journeys without</text>
+    <text x="30" y="60" class="spec-body">decision fatigue before their first experience.</text>
+  </g>
+</svg>

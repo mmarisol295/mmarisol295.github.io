@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syllable Segmentation Game (2023) — Amplify Boost Lectura · Marisol Mejia</title>
+  <meta name="description" content="Case study by Marisol Mejia, Product Design Lead on Amplify Boost Lectura: designing a K–2 Spanish syllable segmentation literacy game with Elkonin boxes, guided onboarding, playtesting, and accessibility semantics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-mark">
+        Marisol Mejia<span class="brand-dot" aria-hidden="true"></span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="../index.html#work" class="nav-link is-active">Work</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="https://www.linkedin.com/in/marisolmejia" target="_blank" rel="noopener noreferrer" class="nav-link nav-link--external">
+          LinkedIn <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <article>
+      <!-- Case Study Hero -->
+      <header class="case-hero">
+        <div class="container">
+          <a href="../index.html#work" class="breadcrumb">← Back to Selected Work</a>
+          <p class="eyebrow">Case Study 01 · Amplify · Boost Lectura</p>
+          <h1 class="case-title">Syllable Segmentation Game</h1>
+          <p class="case-subtitle">
+            Designing a research-backed K–2 Spanish literacy game for Amplify’s Boost Lectura suite—combining phonological Elkonin box scaffolding, playful feedback loops, student testing, and accessibility-ready engineering handoff.
+          </p>
+
+          <dl class="case-meta-grid">
+            <div class="case-meta-item">
+              <dt>Role</dt>
+              <dd>Product Design Lead (Managing 3 Designers)</dd>
+            </div>
+            <div class="case-meta-item">
+              <dt>Product</dt>
+              <dd>Amplify Boost Lectura (K–5)</dd>
+            </div>
+            <div class="case-meta-item">
+              <dt>Year</dt>
+              <dd>2023</dd>
+            </div>
+            <div class="case-meta-item">
+              <dt>Scope</dt>
+              <dd>10 Spanish Literacy Games · Grades K–2</dd>
+            </div>
+          </dl>
+        </div>
+      </header>
+
+      <!-- Hero Banner -->
+      <div class="container case-banner-wrap">
+        <figure class="case-banner">
+          <button type="button" class="zoom-trigger"
+            data-lightbox-src="../assets/images/amplify/01-hero-banner.jpg"
+            data-lightbox-alt="Amplify Boost Lectura Syllable Segmentation Game visual header"
+            data-lightbox-caption="Amplify Boost Lectura — Syllable Segmentation Game for Grades K–2.">
+            <img src="../assets/images/amplify/01-hero-banner.jpg" alt="Amplify Boost Lectura Syllable Segmentation Game visual header">
+            <span class="zoom-badge">Zoom ⤢</span>
+          </button>
+        </figure>
+      </div>
+
+      <!-- Section 1: Overview & Challenge -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">01 · Context &amp; Product Strategy</p>
+          <h2 class="case-h2">Overview &amp; Challenge</h2>
+
+          <div class="case-prose">
+            <p>
+              Amplify provides a digital personalized learning literacy program for grades K–5, designed as a game-based experience to be played in school and at home. Amplify offers both English (<strong>Boost Reading</strong>) and Spanish (<strong>Boost Lectura</strong>) literacy programs.
+            </p>
+            <p>
+              As the <strong>Product Design Lead on Boost Lectura</strong>, my responsibilities included managing a total of 3 designers, delegating tasks to appropriate team members, and maintaining frequent, clear communication across business units. Together we were responsible for creating 10 personalized Spanish literacy games. For this project I led regular design reviews, critiques, brainstorming, and research sessions for our Syllable Segmentation game for grades K–2.
+            </p>
+          </div>
+
+          <div class="spec-columns">
+            <div class="spec-card">
+              <h3 class="spec-card-title">Challenge (Grades K–2)</h3>
+              <ol>
+                <li>Guided onboarding experience</li>
+                <li>Standard items (decoding tasks)</li>
+                <li>Practice item scaffolding</li>
+                <li>Accessibility documentation</li>
+              </ol>
+            </div>
+
+            <div class="spec-card">
+              <h3 class="spec-card-title">Design Constraints</h3>
+              <ol>
+                <li>Work within existing frameworks from previously released games</li>
+                <li>Classroom &amp; home device constraints</li>
+                <li>Early-reader age band (ages 4–6)</li>
+              </ol>
+            </div>
+
+            <div class="spec-card">
+              <h3 class="spec-card-title">Product Goal</h3>
+              <p>
+                Upsell to existing Amplify Reading customers and bundle seamlessly with existing literacy products across school districts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Pedagogy & Game Mechanics -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">02 · Learning Science &amp; Mechanics</p>
+          <h2 class="case-h2">Why Syllable Segmentation in Spanish</h2>
+
+          <div class="case-prose">
+            <p>
+              In collaboration with Content and Research &amp; Measurement teams, it was decided that a syllable segmentation game was essential to include in our suite for Boost Lectura. Spanish is a syllable-timed language, making syllable segmentation a foundational skill for learning how to read by giving students structured practice identifying syllables inside larger words.
+            </p>
+            <p>
+              At Amplify, our approach to game design is distinct from typical entertainment gameplay, while still respecting proven core game mechanics that keep young learners engaged. Together as a cross-functional team, we defined the feedback loop, rewards, rules, and instructional scaffolding for the syllable game.
+            </p>
+          </div>
+
+          <figure class="artifact-figure">
+            <button type="button" class="zoom-trigger"
+              data-lightbox-src="../assets/images/amplify/02-game-mechanics-framework.jpg"
+              data-lightbox-alt="Game mechanics framework defining feedback loops, rewards, rules, and scaffolding"
+              data-lightbox-caption="Collaborative game mechanics alignment covering feedback loop, rewards, rules, and scaffolding.">
+              <img src="../assets/images/amplify/02-game-mechanics-framework.jpg" alt="Game mechanics framework defining feedback loops, rewards, rules, and scaffolding" loading="lazy">
+              <span class="zoom-badge">Zoom ⤢</span>
+            </button>
+            <figcaption class="artifact-caption">
+              <span class="artifact-caption-num">FIG 01</span>
+              <span>Defining the core feedback loop, rewards, rules, and scaffolding with Content and R&amp;M partners.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Section 3: Development Process & Game Loop -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">03 · Workflow &amp; Systems Architecture</p>
+          <h2 class="case-h2">Game Development Process &amp; Core Loop</h2>
+
+          <div class="case-prose">
+            <p>
+              How are we building this? Our game development process is broken down below—we are heavily involved in research sessions, continuous data sharing with R&amp;D, and tight iteration with engineering teams.
+            </p>
+          </div>
+
+          <figure class="artifact-figure">
+            <button type="button" class="zoom-trigger"
+              data-lightbox-src="../assets/images/amplify/03-game-dev-process.jpg"
+              data-lightbox-alt="Amplify game development process diagram"
+              data-lightbox-caption="End-to-end Boost Lectura game development process across Design, R&D, Content, and Engineering.">
+              <img src="../assets/images/amplify/03-game-dev-process.jpg" alt="Amplify game development process diagram" loading="lazy">
+              <span class="zoom-badge">Zoom ⤢</span>
+            </button>
+            <figcaption class="artifact-caption">
+              <span class="artifact-caption-num">FIG 02</span>
+              <span>Amplify’s iterative game development process integrating research sessions, R&amp;D data, and engineering.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="artifact-figure">
+            <button type="button" class="zoom-trigger"
+              data-lightbox-src="../assets/images/amplify/04-game-loop-flow.jpg"
+              data-lightbox-alt="Syllable segmentation game loop and state flow diagram"
+              data-lightbox-caption="Core game loop and item-level instructional flow.">
+              <img src="../assets/images/amplify/04-game-loop-flow.jpg" alt="Syllable segmentation game loop and state flow diagram" loading="lazy">
+              <span class="zoom-badge">Zoom ⤢</span>
+            </button>
+            <figcaption class="artifact-caption">
+              <span class="artifact-caption-num">FIG 03</span>
+              <span>Core game loop mapping audio prompts, student interaction, validation, and corrective scaffolding.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Section 4: Wireframe Explorations -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">04 · Concept Exploration</p>
+          <h2 class="case-h2">Wireframe Explorations &amp; Elkonin Boxes</h2>
+
+          <div class="case-prose">
+            <p>
+              As a team we explored many different ideas, characters, and backgrounds before converging on the <strong>“leap frog”</strong> variation—it fit best with our existing technical framework and instructional content. In subsequent iterations we added <strong>Elkonin boxes</strong> across the pond because they mirror real classroom instruction and provide a research-backed visual scaffold for building phonological awareness.
+            </p>
+          </div>
+
+          <div class="artifact-grid">
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/05-wireframe-exploration-1.jpg"
+                data-lightbox-alt="Wireframe exploration 1 for syllable segmentation game"
+                data-lightbox-caption="Wireframe exploration 01 — Early mechanic and character concept.">
+                <img src="../assets/images/amplify/05-wireframe-exploration-1.jpg" alt="Wireframe exploration 1 for syllable segmentation game" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">FIG 04A</span>
+                <span>Wireframe exploration</span>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/06-wireframe-exploration-2.jpg"
+                data-lightbox-alt="Wireframe exploration 2 for syllable segmentation game"
+                data-lightbox-caption="Wireframe exploration 02 — Alternative visual metaphor and layout.">
+                <img src="../assets/images/amplify/06-wireframe-exploration-2.jpg" alt="Wireframe exploration 2 for syllable segmentation game" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">FIG 04B</span>
+                <span>Wireframe exploration</span>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/07-wireframe-exploration-3.jpg"
+                data-lightbox-alt="Wireframe exploration 3 for syllable segmentation game"
+                data-lightbox-caption="Wireframe exploration 03 — Leap frog interaction refinement.">
+                <img src="../assets/images/amplify/07-wireframe-exploration-3.jpg" alt="Wireframe exploration 3 for syllable segmentation game" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">FIG 04C</span>
+                <span>Wireframe exploration</span>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/08-wireframe-exploration-4.jpg"
+                data-lightbox-alt="Wireframe exploration 4 for syllable segmentation game"
+                data-lightbox-caption="Wireframe exploration 04 — Pond layout and Elkonin box placement.">
+                <img src="../assets/images/amplify/08-wireframe-exploration-4.jpg" alt="Wireframe exploration 4 for syllable segmentation game" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">FIG 04D</span>
+                <span>Wireframe exploration</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Guided Onboarding & Standard Gameplay -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">05 · Instructional Flow &amp; UI States</p>
+          <h2 class="case-h2">Guided Onboarding &amp; Standard Level Items</h2>
+
+          <div class="case-prose">
+            <h3 class="case-h3">Guided Onboarding Sequence</h3>
+            <p>
+              First-time students are presented with 3 guided onboarding items before beginning a standard level, each modeling a different syllable breakdown with voice directions from Alyx and glowing Elkonin boxes.
+            </p>
+          </div>
+
+          <div class="artifact-grid">
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/09-onboarding-directions.jpg"
+                data-lightbox-alt="Onboarding screen showing Alyx avatar giving audio directions and clickable word tile"
+                data-lightbox-caption="Onboarding screen — students listen to directions from Alyx (avatar in nav) and hear the target word. Students can click on the image tile to hear the word again.">
+                <img src="../assets/images/amplify/09-onboarding-directions.jpg" alt="Onboarding screen showing Alyx avatar giving audio directions and clickable word tile" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">ONB 01</span>
+                <span>Students listen to directions from Alyx (avatar in nav) and hear the target word; clicking the image tile replays the word.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/10-onboarding-elkonin-glow-1.jpg"
+                data-lightbox-alt="Elkonin boxes glowing sequentially to reinforce syllable segmentation"
+                data-lightbox-caption="Along with the directions, students see the Elkonin boxes glow to reinforce segmentation.">
+                <img src="../assets/images/amplify/10-onboarding-elkonin-glow-1.jpg" alt="Elkonin boxes glowing sequentially to reinforce syllable segmentation" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">ONB 02</span>
+                <span>Along with the directions, students see the Elkonin boxes glow to reinforce segmentation.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/11-onboarding-elkonin-glow-2.jpg"
+                data-lightbox-alt="Elkonin boxes glowing across multiple syllable slots"
+                data-lightbox-caption="Elkonin boxes glow sequentially across each syllable.">
+                <img src="../assets/images/amplify/11-onboarding-elkonin-glow-2.jpg" alt="Elkonin boxes glowing across multiple syllable slots" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">ONB 03</span>
+                <span>Elkonin boxes glow across each segmented syllable.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/12-onboarding-correct-frog.jpg"
+                data-lightbox-alt="Correct answer celebration where the frog hops across the lake"
+                data-lightbox-caption="Correct answer — the frog hops across the lake on the placed lily pads.">
+                <img src="../assets/images/amplify/12-onboarding-correct-frog.jpg" alt="Correct answer celebration where the frog hops across the lake" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">ONB 04</span>
+                <span>Correct answer — the frog crosses the lake.</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="case-prose">
+            <h3 class="case-h3">Standard Item (Level Gameplay &amp; Corrective Scaffolding)</h3>
+            <p>
+              In standard decoding items, students listen to the target word, place one lily pad per syllable inside the Elkonin boxes, and submit. When an answer has the wrong number of lily pads, Alyx steps in with supportive corrective feedback explaining why.
+            </p>
+          </div>
+
+          <div class="artifact-grid">
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/13-standard-item-listen.jpg"
+                data-lightbox-alt="Standard item where students listen to target word and click boxes to place lily pads"
+                data-lightbox-caption="After listening to the target word, students can click into the boxes to place a lily pad.">
+                <img src="../assets/images/amplify/13-standard-item-listen.jpg" alt="Standard item where students listen to target word and click boxes to place lily pads" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">LVL 01</span>
+                <span>After listening to the target word, students click into the boxes to place a lily pad.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/14-standard-item-place-pads.jpg"
+                data-lightbox-alt="Standard item with lily pads placed and OK button ready"
+                data-lightbox-caption="Once lily pads are placed, students click 'OK' to check their answer.">
+                <img src="../assets/images/amplify/14-standard-item-place-pads.jpg" alt="Standard item with lily pads placed and OK button ready" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">LVL 02</span>
+                <span>Once lily pads are placed, students click “OK”.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/15-standard-item-incorrect.jpg"
+                data-lightbox-alt="Incorrect number of lily pads state"
+                data-lightbox-caption="Incorrect number of lily pads placed by student.">
+                <img src="../assets/images/amplify/15-standard-item-incorrect.jpg" alt="Incorrect number of lily pads state" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">LVL 03</span>
+                <span>Incorrect number of lily pads placed.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/16-standard-item-alyx-feedback.jpg"
+                data-lightbox-alt="Alyx avatar explaining why the number of lily pads was incorrect"
+                data-lightbox-caption="Alyx explains why the number of lily pads was incorrect, scaffolding the student to try again.">
+                <img src="../assets/images/amplify/16-standard-item-alyx-feedback.jpg" alt="Alyx avatar explaining why the number of lily pads was incorrect" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">LVL 04</span>
+                <span>Alyx explains why the number of lily pads was incorrect.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Playtesting Prototype & Video -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">06 · Playtesting &amp; Prototype</p>
+          <h2 class="case-h2">Experimental Prototype &amp; Student Testing</h2>
+
+          <div class="case-prose">
+            <p>
+              In collaboration with the art team and engineering, we built an experimental playable prototype and tested it with a handful of students within the age range of 4–6. Feel free to explore the live experimental build or watch the silent walkthrough recording below.
+            </p>
+            <a href="https://chriskalb.com/experiments/segmentation/" target="_blank" rel="noopener noreferrer" class="action-link" id="amplify-prototype-link">
+              Launch Interactive Prototype ↗
+            </a>
+          </div>
+
+          <div class="embed-stack">
+            <div class="embed-card">
+              <div class="embed-header">
+                <h3 class="embed-title">Prototype Walkthrough Video (No Audio)</h3>
+                <a href="https://chriskalb.com/experiments/segmentation/" target="_blank" rel="noopener noreferrer" class="embed-external">Open live experiment ↗</a>
+              </div>
+              <div class="embed-frame embed-frame--video">
+                <iframe
+                  src="https://www-ccv.adobe.io/v1/player/ccv/GN7RhKYySmV/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
+                  title="Amplify Boost Lectura Syllable Segmentation Prototype Walkthrough"
+                  allowfullscreen
+                  loading="lazy"></iframe>
+              </div>
+              <p class="embed-caption">Recorded walkthrough of the experimental developer prototype tested with 4–6 year old learners (note: silent recording).</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Accessibility & Engineering Handoff -->
+      <section class="case-section">
+        <div class="container">
+          <p class="case-section-label">07 · Handoff &amp; Accessibility Semantics</p>
+          <h2 class="case-h2">Game Design &amp; Accessibility Documentation</h2>
+
+          <div class="case-prose">
+            <p>
+              The final step in our handoff to developers is robust game design documentation covering intended game mechanics, visuals, wireframes, flows, prototype behavior, and accessibility annotations. Below are examples of the semantic accessibility specs we follow at Amplify.
+            </p>
+          </div>
+
+          <div class="artifact-grid">
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/17-a11y-documentation-1.png"
+                data-lightbox-alt="Amplify accessibility semantics and screen-reader annotation documentation sheet 1"
+                data-lightbox-caption="Amplify accessibility annotation and semantic structure documentation (1 of 2).">
+                <img src="../assets/images/amplify/17-a11y-documentation-1.png" alt="Amplify accessibility semantics and screen-reader annotation documentation sheet 1" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">SPEC 01</span>
+                <span>Accessibility semantics &amp; developer handoff annotations.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-figure">
+              <button type="button" class="zoom-trigger"
+                data-lightbox-src="../assets/images/amplify/18-a11y-documentation-2.png"
+                data-lightbox-alt="Amplify accessibility semantics and focus-order annotation documentation sheet 2"
+                data-lightbox-caption="Amplify accessibility annotation and keyboard/focus semantics documentation (2 of 2).">
+                <img src="../assets/images/amplify/18-a11y-documentation-2.png" alt="Amplify accessibility semantics and focus-order annotation documentation sheet 2" loading="lazy">
+                <span class="zoom-badge">Zoom ⤢</span>
+              </button>
+              <figcaption class="artifact-caption">
+                <span class="artifact-caption-num">SPEC 02</span>
+                <span>Interactive state semantics, focus order, and ARIA behavior specifications.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <!-- Case Pagination -->
+    <nav class="case-pagination" aria-label="Case study pagination">
+      <div class="container case-pagination-inner">
+        <a href="ufocus.html" class="case-pager-link">
+          <span class="case-pager-dir">← Previous Project</span>
+          <span class="case-pager-title">ufocus App (2017)</span>
+        </a>
+        <a href="nbc-sports-rwc.html" class="case-pager-link case-pager-link--next">
+          <span class="case-pager-dir">Next Project →</span>
+          <span class="case-pager-title">NBC Sports RWC (2018)</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="eyebrow">Connect</p>
+          <h2 class="footer-heading">Let’s talk product strategy, UX leadership, or your next build.</h2>
+        </div>
+        <a href="https://www.linkedin.com/in/marisolmejia" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+          Connect on LinkedIn ↗
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© Marisol Mejia · Senior Product Designer</span>
+        <div class="footer-links">
+          <a href="../index.html#work">Selected Work</a>
+          <a href="../index.html#about">About</a>
+          <a href="https://www.linkedin.com/in/marisolmejia" target="_blank" rel="noopener noreferrer">linkedin.com/in/marisolmejia</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

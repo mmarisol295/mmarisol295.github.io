@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 780" width="1280" height="780" role="img" aria-labelledby="b2-title b2-desc">
+  <title id="b2-title">Pratt VR Low-Fidelity Wireframe Board 02: Iterated Home Screen Removing Home Suggestions</title>
+  <desc id="b2-desc">Monochrome low-fidelity architectural UX wireframe showing the post-hackathon iteration of the Pratt VR home screen, removing competing home suggestions to present a single high-clarity preloaded experience card for Margie, with before/after comparison, numbered specs, input modalities, and AI voice transcript.</desc>
+
+  <defs>
+    <style>
+      .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      .pin-num { font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; dominant-baseline: central; }
+      .label-xs { font-family: 'IBM Plex Mono', monospace; font-size: 9.5px; letter-spacing: 0.06em; fill: #57524A; }
+      .spec-title { font-family: 'Inter', sans-serif; font-size: 12.5px; font-weight: 700; fill: #1A1916; }
+      .spec-body { font-family: 'Inter', sans-serif; font-size: 11.5px; fill: #4A463F; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="780" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="1279" height="779" fill="none" stroke="#1A1916" stroke-width="1"/>
+
+  <!-- Top Title Block -->
+  <rect x="0" y="0" width="1280" height="62" fill="#F7F7F5"/>
+  <line x1="0" y1="62" x2="1280" y2="62" stroke="#1A1916" stroke-width="1.2"/>
+  <text x="28" y="25" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.1em" fill="#57524A">PRATT VR — LOW-FIDELITY UX SPECIFICATION · BOARD 02 / 04</text>
+  <text x="28" y="47" class="sans" font-size="17" font-weight="700" fill="#1A1916">Iterated Home Screen — Single-Focus Entry (Suggestions Removed)</text>
+  <text x="1252" y="26" class="mono" font-size="10" fill="#57524A" text-anchor="end">DESIGN ITERATION: POST-HACKATHON</text>
+  <text x="1252" y="45" class="mono" font-size="10" fill="#57524A" text-anchor="end">GOAL: MINIMIZE COGNITIVE LOAD AT LAUNCH</text>
+
+  <line x1="848" y1="62" x2="848" y2="780" stroke="#1A1916" stroke-width="1"/>
+
+  <!-- VR Headset Icon -->
+  <g transform="translate(446, 82)" fill="none" stroke="#1A1916" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="8" y="6" width="52" height="30" rx="7"/>
+    <path d="M2 14 h6 v14 h-6 z M60 14 h6 v14 h-6 z"/>
+    <path d="M24 36 c3 -6 17 -6 20 0"/>
+    <line x1="20" y1="6" x2="20" y2="1"/>
+    <line x1="48" y1="6" x2="48" y2="1"/>
+    <line x1="20" y1="1" x2="48" y2="1"/>
+  </g>
+  <text x="480" y="135" class="label-xs" text-anchor="middle">HOME VIEWPORT — ITERATED SINGLE-TASK ARCHITECTURE</text>
+
+  <!-- Input Modality Rail -->
+  <g transform="translate(24, 178)">
+    <text x="36" y="0" class="label-xs" text-anchor="middle" font-weight="600">INPUTS</text>
+    <line x1="10" y1="8" x2="62" y2="8" stroke="#D2CFC7" stroke-width="1"/>
+
+    <g transform="translate(18, 28)" fill="none" stroke="#1A1916" stroke-width="1.7" stroke-linecap="round">
+      <rect x="12" y="2" width="12" height="20" rx="6"/>
+      <path d="M6 16 a12 12 0 0 0 24 0"/>
+      <line x1="18" y1="28" x2="18" y2="34"/>
+      <line x1="12" y1="34" x2="24" y2="34"/>
+    </g>
+    <text x="36" y="78" class="label-xs" text-anchor="middle">VOICE</text>
+
+    <g transform="translate(18, 112)" fill="none" stroke="#1A1916" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="18" cy="8" r="6" stroke-dasharray="2 2"/>
+      <path d="M18 8 v16 M18 16 c4 -2 7 0 7 4 v6 c0 5 -3 8 -8 8 h-3 c-5 0 -8 -3 -8 -8 v-6 c0 -2 2 -3 4 -2 l2 2 v-6 c0 -3 4 -3 6 -1"/>
+    </g>
+    <text x="36" y="162" class="label-xs" text-anchor="middle">AIRTAP</text>
+
+    <g transform="translate(18, 196)" fill="none" stroke="#1A1916" stroke-width="1.7">
+      <path d="M3 16 c5 -8 25 -8 30 0 c-5 8 -25 8 -30 0 z"/>
+      <circle cx="18" cy="16" r="4"/>
+    </g>
+    <text x="36" y="236" class="label-xs" text-anchor="middle">GAZE</text>
+  </g>
+
+  <!-- Main VR Viewport Frame -->
+  <rect x="116" y="152" width="700" height="432" rx="22" fill="#FFFFFF" stroke="#1A1916" stroke-width="2.4"/>
+  <rect x="128" y="164" width="676" height="408" rx="14" fill="#F7F7F5" stroke="#D2CFC7" stroke-width="1"/>
+
+  <!-- Subtle Centered Greeting Header -->
+  <text x="160" y="200" class="mono" font-size="11" font-weight="600" fill="#57524A">WELCOME, MARGIE · PERSONAL LIBRARY</text>
+  <rect x="646" y="182" width="136" height="26" rx="4" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.2"/>
+  <text x="714" y="199" class="mono" font-size="10" font-weight="600" fill="#1A1916" text-anchor="middle">VOICE: "HELP"</text>
+
+  <!-- Centered Single Preloaded Trip Card (Uncluttered!) -->
+  <rect x="182" y="228" width="568" height="268" rx="12" fill="#FFFFFF" stroke="#1A1916" stroke-width="2"/>
+
+  <!-- Left Architectural Wireframe Preview Box inside Card -->
+  <rect x="206" y="252" width="212" height="220" rx="6" fill="#EDEDEA" stroke="#57524A" stroke-width="1.2"/>
+  <line x1="206" y1="252" x2="418" y2="472" stroke="#C7C4BC" stroke-width="1"/>
+  <line x1="418" y1="252" x2="206" y2="472" stroke="#C7C4BC" stroke-width="1"/>
+  <!-- Simple Wireframe Dome/Landmark Schematic -->
+  <rect x="252" y="328" width="120" height="84" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.4"/>
+  <path d="M266 328 a46 42 0 0 1 92 0" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.4"/>
+  <line x1="312" y1="274" x2="312" y2="286" stroke="#1A1916" stroke-width="1.4"/>
+  <text x="312" y="440" class="mono" font-size="9.5" fill="#57524A" text-anchor="middle">LANDMARK WIREFRAME PREVIEW</text>
+
+  <!-- Right Copy & Single Primary Action inside Card -->
+  <rect x="444" y="254" width="166" height="22" rx="3" fill="#EDEDEA" stroke="#8E8A82" stroke-width="1"/>
+  <text x="527" y="269" class="mono" font-size="9.5" font-weight="600" fill="#1A1916" text-anchor="middle">YOUR PRELOADED TRIP</text>
+
+  <text x="444" y="308" class="sans" font-size="22" font-weight="700" fill="#1A1916">The Vatican, Italy</text>
+  <text x="444" y="334" class="sans" font-size="13" fill="#4A463F">Curated art history walk · ~15 minutes</text>
+  <text x="444" y="354" class="sans" font-size="12.5" fill="#57524A">Narrated guide · Seated safe-zone ready</text>
+
+  <!-- Primary Oversized CTA Button (Gaze + Airtap + Voice) -->
+  <rect x="444" y="384" width="276" height="54" rx="8" fill="#1A1916"/>
+  <text x="582" y="410" class="sans" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Begin Experience</text>
+  <text x="582" y="427" class="mono" font-size="9.5" fill="#D2CFC7" text-anchor="middle">GAZE + AIRTAP  OR  SAY "BEGIN"</text>
+
+  <!-- Secondary Subtle Action -->
+  <text x="444" y="464" class="mono" font-size="10" fill="#57524A">DOUBLE AIRTAP TO EXIT · SAY "SETTINGS" FOR AUDIO</text>
+
+  <!-- Bottom Calm Space Note inside Viewport -->
+  <line x1="182" y1="522" x2="750" y2="522" stroke="#D2CFC7" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="466" y="544" class="mono" font-size="10" fill="#57524A" text-anchor="middle">NO COMPETING SUGGESTIONS ON HOME — RECOMMENDATIONS DEFERRED TO POST-SESSION LOUNGE (BOARD 04)</text>
+
+  <!-- Numbered Callout Pins -->
+  <g transform="translate(182, 228)">
+    <circle r="12" fill="#1A1916"/><text class="pin-num">1</text>
+  </g>
+  <g transform="translate(720, 411)">
+    <circle r="12" fill="#1A1916"/><text class="pin-num">2</text>
+  </g>
+  <g transform="translate(744, 522)">
+    <circle r="12" fill="#1A1916"/><text class="pin-num">3</text>
+  </g>
+  <g transform="translate(646, 195)">
+    <circle r="12" fill="#1A1916"/><text class="pin-num">4</text>
+  </g>
+
+  <!-- AI VOICE TRANSCRIPT BOX -->
+  <rect x="116" y="608" width="700" height="142" rx="10" fill="#F7F7F5" stroke="#1A1916" stroke-width="1.4"/>
+  <g transform="translate(142, 636)" fill="none" stroke="#1A1916" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="4,14 12,14 22,5 22,33 12,24 4,24"/>
+    <path d="M28,12 c4,4 4,10 0,14"/>
+    <path d="M33,7 c7,7 7,17 0,24"/>
+  </g>
+  <text x="200" y="636" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#1A1916">AI VOICE ASSISTANT TRANSCRIPT — ITERATED HOME SCREEN</text>
+  <text x="200" y="660" class="sans" font-size="12.5" fill="#1A1916">“Welcome Margie! Your preloaded 15-minute trip to the Vatican is right in front of you.</text>
+  <text x="200" y="680" class="sans" font-size="12.5" fill="#1A1916">I’ve kept the screen simple so you can start right away—gaze at ‘Begin Experience’ and</text>
+  <text x="200" y="700" class="sans" font-size="12.5" fill="#1A1916">airtap, or simply say ‘begin’. After your visit, I’ll share new suggestions and invite you</text>
+  <text x="200" y="720" class="sans" font-size="12.5" fill="#1A1916">to the community lounge. Say ‘help’ anytime if you need a hand.”</text>
+
+  <!-- RIGHT COLUMN: BEFORE/AFTER DIAGRAM + SPECS -->
+  <g transform="translate(874, 92)">
+    <text x="0" y="0" class="mono" font-size="11" font-weight="700" letter-spacing="0.1em" fill="#1A1916">ITERATION RATIONALE (BEFORE → AFTER)</text>
+    <line x1="0" y1="12" x2="378" y2="12" stroke="#1A1916" stroke-width="1.2"/>
+
+    <!-- Mini Before / After Architectural Comparison -->
+    <g transform="translate(0, 26)">
+      <!-- Before Box -->
+      <rect x="0" y="0" width="174" height="104" rx="5" fill="#F7F7F5" stroke="#8E8A82" stroke-width="1.2"/>
+      <text x="10" y="16" class="mono" font-size="9" font-weight="700" fill="#57524A">V1 HACKATHON (3 CHOICES)</text>
+      <rect x="10" y="26" width="84" height="66" fill="#FFFFFF" stroke="#8E8A82" stroke-width="1"/>
+      <text x="52" y="62" class="mono" font-size="8" fill="#57524A" text-anchor="middle">Your Trip</text>
+      <rect x="102" y="26" width="62" height="30" fill="#EDEDEA" stroke="#8E8A82" stroke-width="1" stroke-dasharray="3 2"/>
+      <line x1="104" y1="28" x2="162" y2="54" stroke="#57524A" stroke-width="1"/>
+      <text x="133" y="44" class="mono" font-size="7.5" fill="#57524A" text-anchor="middle">Sugg. 1</text>
+      <rect x="102" y="62" width="62" height="30" fill="#EDEDEA" stroke="#8E8A82" stroke-width="1" stroke-dasharray="3 2"/>
+      <line x1="104" y1="64" x2="162" y2="90" stroke="#57524A" stroke-width="1"/>
+      <text x="133" y="80" class="mono" font-size="7.5" fill="#57524A" text-anchor="middle">Sugg. 2</text>
+
+      <!-- Arrow -->
+      <text x="189" y="56" class="mono" font-size="14" font-weight="700" fill="#1A1916" text-anchor="middle">→</text>
+
+      <!-- After Box -->
+      <rect x="204" y="0" width="174" height="104" rx="5" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.6"/>
+      <text x="214" y="16" class="mono" font-size="9" font-weight="700" fill="#1A1916">V2 ITERATED (1 FOCUS)</text>
+      <rect x="220" y="28" width="142" height="64" rx="3" fill="#EDEDEA" stroke="#1A1916" stroke-width="1.4"/>
+      <text x="291" y="56" class="mono" font-size="8.5" font-weight="700" fill="#1A1916" text-anchor="middle">PRELOADED TRIP</text>
+      <text x="291" y="72" class="mono" font-size="7.5" fill="#57524A" text-anchor="middle">[ BEGIN ]</text>
+    </g>
+
+    <text x="0" y="164" class="mono" font-size="11" font-weight="700" letter-spacing="0.1em" fill="#1A1916">INTERACTION SPECIFICATIONS</text>
+    <line x1="0" y1="176" x2="378" y2="176" stroke="#1A1916" stroke-width="1.2"/>
+
+    <!-- Spec 01 -->
+    <g transform="translate(0, 198)">
+      <circle cx="12" cy="8" r="11" fill="#1A1916"/><text x="12" y="8" class="pin-num">1</text>
+      <text x="32" y="12" class="spec-title">Single Centered Hero Card</text>
+      <text x="32" y="31" class="spec-body">Eliminates split attention between left/right</text>
+      <text x="32" y="47" class="spec-body">panels so first-time senior VR users immediately</text>
+      <text x="32" y="63" class="spec-body">recognize their scheduled 15-minute session.</text>
+    </g>
+
+    <!-- Spec 02 -->
+    <g transform="translate(0, 286)">
+      <circle cx="12" cy="8" r="11" fill="#1A1916"/><text x="12" y="8" class="pin-num">2</text>
+      <text x="32" y="12" class="spec-title">Generous Multimodal Hit Target</text>
+      <text x="32" y="31" class="spec-body">Oversized high-contrast CTA supports gaze +</text>
+      <text x="32" y="47" class="spec-body">airtap or voice (“Begin” / “Select”) with a</text>
+      <text x="32" y="63" class="spec-body">forgiving 4° gaze dwell tolerance.</text>
+    </g>
+
+    <!-- Spec 03 -->
+    <g transform="translate(0, 374)">
+      <circle cx="12" cy="8" r="11" fill="#1A1916"/><text x="12" y="8" class="pin-num">3</text>
+      <text x="32" y="12" class="spec-title">Deferred Recommendations Pattern</text>
+      <text x="32" y="31" class="spec-body">Directly implements Marisol’s hackathon</text>
+      <text x="32" y="47" class="spec-body">iteration note: suggestions move to the end of</text>
+      <text x="32" y="63" class="spec-body">the session once confidence &amp; curiosity peak.</text>
+    </g>
+
+    <!-- Spec 04 -->
+    <g transform="translate(0, 462)">
+      <circle cx="12" cy="8" r="11" fill="#1A1916"/><text x="12" y="8" class="pin-num">4</text>
+      <text x="32" y="12" class="spec-title">Persistent Low-Anxiety Help Anchor</text>
+      <text x="32" y="31" class="spec-body">Top-right voice affordance stays in a fixed</text>
+      <text x="32" y="47" class="spec-body">spatial coordinate across every screen to build</text>
+      <text x="32" y="63" class="spec-body">predictable muscle memory.</text>
+    </g>
+
+    <!-- Footer Transition Box -->
+    <rect x="0" y="560" width="378" height="98" rx="6" fill="#F7F7F5" stroke="#1A1916" stroke-width="1.2"/>
+    <text x="16" y="584" class="mono" font-size="10" font-weight="700" fill="#1A1916">TRANSITION TRIGGER</text>
+    <text x="16" y="606" class="sans" font-size="11.5" fill="#4A463F">User gazes at primary card &amp; airtaps (or says</text>
+    <text x="16" y="622" class="sans" font-size="11.5" fill="#4A463F">“Begin”) → gentle 1.2s fade into Vatican gallery.</text>
+    <text x="16" y="644" class="mono" font-size="9.5" fill="#57524A">NEXT STATE → BOARD 03: VATICAN NAVIGATION</text>
+  </g>
+</svg>

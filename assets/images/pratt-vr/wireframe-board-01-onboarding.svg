@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 780" width="1280" height="780" role="img" aria-labelledby="b1-title b1-desc">
+  <title id="b1-title">Pratt VR Low-Fidelity Wireframe Board 01: Onboarding and AI Real-Space Safety Calibration</title>
+  <desc id="b1-desc">Monochrome low-fidelity architectural UX wireframe showing VR headset welcome, real-space room perimeter calibration with furniture obstacle detection, seated or standing mode check, gesture calibration, numbered interaction specifications, input modalities, and AI voice transcript for Margie.</desc>
+
+  <defs>
+    <style>
+      .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      .serif { font-family: 'Newsreader', Georgia, serif; }
+      .pin-num { font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; dominant-baseline: central; }
+      .label-sm { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.08em; fill: #57524A; }
+      .label-xs { font-family: 'IBM Plex Mono', monospace; font-size: 9.5px; letter-spacing: 0.06em; fill: #57524A; }
+      .spec-title { font-family: 'Inter', sans-serif; font-size: 12.5px; font-weight: 700; fill: #1A1916; }
+      .spec-body { font-family: 'Inter', sans-serif; font-size: 11.5px; fill: #4A463F; }
+    </style>
+    <pattern id="diagHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#C7C4BC" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Pure White Architectural Sheet -->
+  <rect x="0" y="0" width="1280" height="780" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="1279" height="779" fill="none" stroke="#1A1916" stroke-width="1"/>
+
+  <!-- Top Title Block -->
+  <rect x="0" y="0" width="1280" height="62" fill="#F7F7F5"/>
+  <line x1="0" y1="62" x2="1280" y2="62" stroke="#1A1916" stroke-width="1.2"/>
+  <text x="28" y="25" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.1em" fill="#57524A">PRATT VR — LOW-FIDELITY UX SPECIFICATION · BOARD 01 / 04</text>
+  <text x="28" y="47" class="sans" font-size="17" font-weight="700" fill="#1A1916">Onboarding &amp; AI Real-Space Safety Calibration</text>
+  <text x="1252" y="26" class="mono" font-size="10" fill="#57524A" text-anchor="end">PERSONA: MARGIE (AGE 68)</text>
+  <text x="1252" y="45" class="mono" font-size="10" fill="#57524A" text-anchor="end">MODE: SEATED / LIMITED WALKABLE RADIUS</text>
+
+  <!-- Vertical Column Divider -->
+  <line x1="848" y1="62" x2="848" y2="780" stroke="#1A1916" stroke-width="1"/>
+
+  <!-- LEFT: VR VIEWPORT + MODALITY RAIL -->
+  <!-- VR Headset Icon Centered over Viewport (x center = 480) -->
+  <g transform="translate(446, 82)" fill="none" stroke="#1A1916" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="8" y="6" width="52" height="30" rx="7"/>
+    <path d="M2 14 h6 v14 h-6 z M60 14 h6 v14 h-6 z"/>
+    <path d="M24 36 c3 -6 17 -6 20 0"/>
+    <line x1="20" y1="6" x2="20" y2="1"/>
+    <line x1="48" y1="6" x2="48" y2="1"/>
+    <line x1="20" y1="1" x2="48" y2="1"/>
+  </g>
+  <text x="480" y="135" class="label-xs" text-anchor="middle">HEADSET PLACED — AUTO-CALIBRATION VIEWPORT (110° FOV)</text>
+
+  <!-- Input Modality Rail (Left Margin) -->
+  <g transform="translate(24, 178)">
+    <text x="36" y="0" class="label-xs" text-anchor="middle" font-weight="600">INPUTS</text>
+    <line x1="10" y1="8" x2="62" y2="8" stroke="#D2CFC7" stroke-width="1"/>
+
+    <!-- Voice Mic Icon -->
+    <g transform="translate(18, 24)" fill="none" stroke="#1A1916" stroke-width="1.7" stroke-linecap="round">
+      <rect x="12" y="2" width="12" height="20" rx="6"/>
+      <path d="M6 16 a12 12 0 0 0 24 0"/>
+      <line x1="18" y1="28" x2="18" y2="34"/>
+      <line x1="12" y1="34" x2="24" y2="34"/>
+    </g>
+    <text x="36" y="74" class="label-xs" text-anchor="middle">VOICE</text>
+
+    <!-- Airtap Gesture Icon -->
+    <g transform="translate(18, 102)" fill="none" stroke="#1A1916" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="18" cy="8" r="6" stroke-dasharray="2 2"/>
+      <path d="M18 8 v16 M18 16 c4 -2 7 0 7 4 v6 c0 5 -3 8 -8 8 h-3 c-5 0 -8 -3 -8 -8 v-6 c0 -2 2 -3 4 -2 l2 2 v-6 c0 -3 4 -3 6 -1"/>
+    </g>
+    <text x="36" y="152" class="label-xs" text-anchor="middle">AIRTAP</text>
+
+    <!-- Spatial Room Scan Icon -->
+    <g transform="translate(18, 180)" fill="none" stroke="#1A1916" stroke-width="1.7" stroke-linecap="round">
+      <path d="M4 10 V4 H10 M26 4 H32 V10 M32 24 V30 H26 M10 30 H4 V24"/>
+      <circle cx="18" cy="17" r="5" stroke-dasharray="3 2"/>
+      <circle cx="18" cy="17" r="1.5" fill="#1A1916"/>
+    </g>
+    <text x="36" y="228" class="label-xs" text-anchor="middle">ROOM AI</text>
+
+    <!-- Gaze Icon -->
+    <g transform="translate(18, 254)" fill="none" stroke="#1A1916" stroke-width="1.7">
+      <path d="M3 16 c5 -8 25 -8 30 0 c-5 8 -25 8 -30 0 z"/>
+      <circle cx="18" cy="16" r="4"/>
+    </g>
+    <text x="36" y="294" class="label-xs" text-anchor="middle">GAZE</text>
+  </g>
+
+  <!-- Main VR Viewport Frame -->
+  <rect x="116" y="152" width="700" height="432" rx="22" fill="#FFFFFF" stroke="#1A1916" stroke-width="2.4"/>
+  <rect x="128" y="164" width="676" height="408" rx="14" fill="#F7F7F5" stroke="#D2CFC7" stroke-width="1"/>
+
+  <!-- Top HUD Status Bar inside VR Viewport -->
+  <rect x="148" y="180" width="636" height="38" rx="6" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.2"/>
+  <text x="166" y="203" class="mono" font-size="11" font-weight="600" fill="#1A1916">STEP 1 OF 2 · SAFETY &amp; SPACE CALIBRATION</text>
+  <rect x="650" y="189" width="118" height="20" rx="4" fill="#EDEDEA" stroke="#1A1916" stroke-width="1"/>
+  <text x="709" y="203" class="mono" font-size="9.5" font-weight="600" fill="#1A1916" text-anchor="middle">SAY "HELP" ANYTIME</text>
+
+  <!-- Left Sub-Panel inside VR: AI Real-Space Boundary Map -->
+  <rect x="148" y="232" width="388" height="270" rx="8" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.4"/>
+  <text x="164" y="254" class="mono" font-size="10.5" font-weight="600" fill="#1A1916">REAL-SPACE PERIMETER MAP (TOP-DOWN AI SCAN)</text>
+  <line x1="148" y1="264" x2="536" y2="264" stroke="#D2CFC7" stroke-width="1"/>
+
+  <!-- Room Architectural Floor Grid -->
+  <rect x="168" y="274" width="348" height="190" fill="#F7F7F5" stroke="#8E8A82" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <!-- Detected Obstacles (Hatched Wireframe Boxes) -->
+  <rect x="176" y="282" width="84" height="40" fill="url(#diagHatch)" stroke="#57524A" stroke-width="1.2"/>
+  <text x="218" y="306" class="mono" font-size="9" fill="#1A1916" text-anchor="middle">SIDE TABLE</text>
+
+  <rect x="424" y="282" width="84" height="68" fill="url(#diagHatch)" stroke="#57524A" stroke-width="1.2"/>
+  <text x="466" y="319" class="mono" font-size="9" fill="#1A1916" text-anchor="middle">BOOKSHELF</text>
+
+  <rect x="176" y="410" width="98" height="46" fill="url(#diagHatch)" stroke="#57524A" stroke-width="1.2"/>
+  <text x="225" y="437" class="mono" font-size="9" fill="#1A1916" text-anchor="middle">COFFEE TABLE</text>
+
+  <!-- Mapped Virtual Safe-Zone Boundary Ring -->
+  <ellipse cx="344" cy="372" rx="82" ry="64" fill="#FFFFFF" fill-opacity="0.9" stroke="#1A1916" stroke-width="2" stroke-dasharray="7 4"/>
+  <ellipse cx="344" cy="372" rx="50" ry="39" fill="none" stroke="#8E8A82" stroke-width="1" stroke-dasharray="2 3"/>
+
+  <!-- User Position Node -->
+  <circle cx="344" cy="368" r="13" fill="#EDEDEA" stroke="#1A1916" stroke-width="1.8"/>
+  <circle cx="344" cy="368" r="4" fill="#1A1916"/>
+  <text x="344" y="398" class="mono" font-size="9.5" font-weight="600" fill="#1A1916" text-anchor="middle">MARGIE (SEATED)</text>
+
+  <!-- Clean Status Bar Below Floor Grid (Zero Overlap) -->
+  <line x1="148" y1="474" x2="536" y2="474" stroke="#D2CFC7" stroke-width="1"/>
+  <text x="342" y="492" class="mono" font-size="9.5" font-weight="600" fill="#57524A" text-anchor="middle">SAFE RADIUS: 1.8m · BOUNDARY LOCKED</text>
+
+  <!-- Right Sub-Panel inside VR: Mode & Gesture Calibration -->
+  <rect x="550" y="232" width="234" height="128" rx="8" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.4"/>
+  <text x="566" y="254" class="mono" font-size="10.5" font-weight="600" fill="#1A1916">POSTURE &amp; COMFORT</text>
+  <line x1="550" y1="264" x2="784" y2="264" stroke="#D2CFC7" stroke-width="1"/>
+
+  <!-- Selected Option: Seated -->
+  <rect x="566" y="276" width="202" height="32" rx="4" fill="#1A1916"/>
+  <text x="580" y="296" class="sans" font-size="11.5" font-weight="600" fill="#FFFFFF">[✓] Seated Mode (Default)</text>
+  <!-- Unselected Option: Standing -->
+  <rect x="566" y="316" width="202" height="32" rx="4" fill="#F7F7F5" stroke="#8E8A82" stroke-width="1.2"/>
+  <text x="580" y="336" class="sans" font-size="11.5" fill="#57524A">[ ] Standing / Assisted Walk</text>
+
+  <!-- Gesture Learning Check Box -->
+  <rect x="550" y="372" width="234" height="130" rx="8" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.4"/>
+  <text x="566" y="394" class="mono" font-size="10.5" font-weight="600" fill="#1A1916">AI GESTURE CALIBRATION</text>
+  <line x1="550" y1="404" x2="784" y2="404" stroke="#D2CFC7" stroke-width="1"/>
+  <text x="566" y="424" class="sans" font-size="11" fill="#4A463F">Try 1 comfortable airtap</text>
+  <text x="566" y="440" class="sans" font-size="11" fill="#4A463F">or say "Continue" to train AI.</text>
+  <rect x="566" y="454" width="202" height="34" rx="5" fill="#EDEDEA" stroke="#1A1916" stroke-width="1.5"/>
+  <text x="667" y="475" class="mono" font-size="10.5" font-weight="700" fill="#1A1916" text-anchor="middle">TEST TARGET · AIRTAP HERE</text>
+
+  <!-- Bottom Confirmation Strip inside VR -->
+  <rect x="148" y="514" width="636" height="44" rx="6" fill="#FFFFFF" stroke="#1A1916" stroke-width="1.4"/>
+  <text x="166" y="540" class="mono" font-size="10.5" fill="#57524A">REAL-SPACE MATCH: 100% · OBSTACLES GUARDED (3) · AUDIO VOLUME: COMFORTABLE</text>
+  <rect x="652" y="522" width="120" height="28" rx="4" fill="#1A1916"/>
+  <text x="712" y="540" class="mono" font-size="10.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">BEGIN HOME →</text>
+
+  <!-- Numbered Callout Pins inside Viewport -->
+  <g transform="translate(344, 308)">
+    <circle r="12" fill="#1A1916"/><text class="pin-num">1</text>
+  </g>
+  <g transform="translate(218, 286)">
+    <circle r="12" fill="#1A1916"/><text class="pin-num">2</text>
+  </g>
+  <g transform="translate(768, 292)">
+    <circle r="12" fill="#1A1916"/><text class="pin-num">3</text>
+  </g>
+  <g transform="translate(768, 471)">
+    <circle r="12" fill="#1A1916"/><text class="pin-num">4</text>
+  </g>
+  <g transform="translate(712, 180)">
+    <circle r="12" fill="#1A1916"/><text class="pin-num">5</text>
+  </g>
+
+  <!-- AI VOICE TRANSCRIPT BOX (Bottom Left) -->
+  <rect x="116" y="608" width="700" height="142" rx="10" fill="#F7F7F5" stroke="#1A1916" stroke-width="1.4"/>
+  <!-- Speaker Icon -->
+  <g transform="translate(142, 636)" fill="none" stroke="#1A1916" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="4,14 12,14 22,5 22,33 12,24 4,24"/>
+    <path d="M28,12 c4,4 4,10 0,14"/>
+    <path d="M33,7 c7,7 7,17 0,24"/>
+  </g>
+  <text x="200" y="636" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#1A1916">AI VOICE ASSISTANT TRANSCRIPT — HEADSET ONBOARDING</text>
+  <text x="200" y="660" class="sans" font-size="12.5" fill="#1A1916">“Hello Margie, welcome back. I’ve scanned the room around your chair so your virtual</text>
+  <text x="200" y="680" class="sans" font-size="12.5" fill="#1A1916">space matches your real space safely—your side table and bookshelf are marked as soft</text>
+  <text x="200" y="700" class="sans" font-size="12.5" fill="#1A1916">boundaries. Whenever you’re ready, gently airtap the target box or simply say ‘continue’</text>
+  <text x="200" y="720" class="sans" font-size="12.5" fill="#1A1916">so I can learn your natural reach. If anything feels unclear, just say ‘help’.”</text>
+
+  <!-- RIGHT COLUMN: NUMBERED INTERACTION SPECIFICATIONS -->
+  <g transform="translate(874, 92)">
+    <text x="0" y="0" class="mono" font-size="11" font-weight="700" letter-spacing="0.1em" fill="#1A1916">INTERACTION SPECIFICATIONS</text>
+    <line x1="0" y1="12" x2="378" y2="12" stroke="#1A1916" stroke-width="1.2"/>
+
+    <!-- Spec 01 -->
+    <g transform="translate(0, 34)">
+      <circle cx="12" cy="8" r="11" fill="#1A1916"/><text x="12" y="8" class="pin-num">1</text>
+      <text x="32" y="12" class="spec-title">AI Real-Space Boundary Parity</text>
+      <text x="32" y="31" class="spec-body">Headset sensors map physical room dimensions</text>
+      <text x="32" y="47" class="spec-body">and mirror them 1:1 virtually so seniors never</text>
+      <text x="32" y="63" class="spec-body">walk or reach beyond real physical limits.</text>
+    </g>
+
+    <!-- Spec 02 -->
+    <g transform="translate(0, 122)">
+      <circle cx="12" cy="8" r="11" fill="#1A1916"/><text x="12" y="8" class="pin-num">2</text>
+      <text x="32" y="12" class="spec-title">Obstacle Guarding &amp; Soft Fade</text>
+      <text x="32" y="31" class="spec-body">Detected furniture (tables, shelves) renders as</text>
+      <text x="32" y="47" class="spec-body">gentle monochrome wireframe contours if the</text>
+      <text x="32" y="63" class="spec-body">user approaches within 0.4m of the edge.</text>
+    </g>
+
+    <!-- Spec 03 -->
+    <g transform="translate(0, 210)">
+      <circle cx="12" cy="8" r="11" fill="#1A1916"/><text x="12" y="8" class="pin-num">3</text>
+      <text x="32" y="12" class="spec-title">Seated-First Mobility Default</text>
+      <text x="32" y="31" class="spec-body">Defaults to Seated Mode for physical safety and</text>
+      <text x="32" y="47" class="spec-body">fatigue reduction; allows full 360° exploration</text>
+      <text x="32" y="63" class="spec-body">via slight head turns without needing to stand.</text>
+    </g>
+
+    <!-- Spec 04 -->
+    <g transform="translate(0, 298)">
+      <circle cx="12" cy="8" r="11" fill="#1A1916"/><text x="12" y="8" class="pin-num">4</text>
+      <text x="32" y="12" class="spec-title">Adaptive Gesture Calibration</text>
+      <text x="32" y="31" class="spec-body">AI observes a single airtap to calibrate tremor</text>
+      <text x="32" y="47" class="spec-body">tolerance and reach height; voice “Continue”</text>
+      <text x="32" y="63" class="spec-body">provides full hands-free parity for arthritis.</text>
+    </g>
+
+    <!-- Spec 05 -->
+    <g transform="translate(0, 386)">
+      <circle cx="12" cy="8" r="11" fill="#1A1916"/><text x="12" y="8" class="pin-num">5</text>
+      <text x="32" y="12" class="spec-title">Always-On Voice Safety Net</text>
+      <text x="32" y="31" class="spec-body">Persistent top-right reminder confirms users</text>
+      <text x="32" y="47" class="spec-body">can say “Help” at any moment without hunting</text>
+      <text x="32" y="63" class="spec-body">for hardware buttons or controller menus.</text>
+    </g>
+
+    <!-- Accessibility & Modality Matrix -->
+    <rect x="0" y="486" width="378" height="172" rx="6" fill="#F7F7F5" stroke="#1A1916" stroke-width="1.2"/>
+    <text x="16" y="510" class="mono" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#1A1916">ACCESSIBILITY CHECKLIST (AGES 65–75)</text>
+    <line x1="16" y1="520" x2="362" y2="520" stroke="#D2CFC7" stroke-width="1"/>
+    <text x="16" y="542" class="mono" font-size="10" fill="#1A1916">VISION     · High-contrast 18pt+ spatial labels</text>
+    <text x="16" y="564" class="mono" font-size="10" fill="#1A1916">PHYSICAL   · Zero controller; seated + voice alt</text>
+    <text x="16" y="586" class="mono" font-size="10" fill="#1A1916">HEARING    · Synchronized captions + clear pace</text>
+    <text x="16" y="608" class="mono" font-size="10" fill="#1A1916">COGNITIVE  · 1 step at a time; calm narration</text>
+    <text x="16" y="638" class="mono" font-size="9.5" fill="#57524A">NEXT STATE → BOARD 02: ITERATED HOME SCREEN</text>
+  </g>
+</svg>
